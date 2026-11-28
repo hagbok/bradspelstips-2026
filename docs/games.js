@@ -362,7 +362,7 @@ const GAMES = [
     cat: "snabba", isNew: true,
     players: "2-5", time: "15 min",
     bgg: "https://boardgamegeek.com/boardgame/291453/scout",
-    text: "",
+    text: "Ett kortspel där du försöker bli av med dina kort, men samtidigt samla poäng. Varje kort har 2 siffror, en upp och en ner, Du får inte sortera dina kort utan försöker skapa kraftfulla kombinationer på handen genom att plock upp passande kort och placera dem i din hand där de passar. Ett klurigt kortspel där du försöker bakansera att skapa bra kombinationer med att hinna lägga ut dem.",
   },
   {
     name: "Point Salad",
