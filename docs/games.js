@@ -384,7 +384,7 @@ const GAMES = [
     name: "Smart10",
     img: "img/smart10.png",
     cat: "party", isNew: true,
-    players: "2-8", time: "20-120 min",
+    players: "2-8", time: "20 min",
     bgg: "https://boardgamegeek.com/boardgame/241590/smart10",
     text: "Bra frågespel där du kan chansa om du inte har en aning. Avslöja nästa fråga, turas sedan om att lyfta pluppar i brädet för att rätta era svar. Har man fel förlorar man alla poäng denna fråga så det gäller att stanna i tid, Frågorna är av typen Vilka av följande personer är amerikanska preidenter, rangordna dessa länder efter befolkningsstorlek. Du behöver bara gissa så länge du tror du gissar rätt och kan börja med högst eller lägst. Det har kommit flera expansioner med olika teman.",
   },
