@@ -310,6 +310,7 @@ const GAMES = [
   // Tills texten är ifylld visas "Text kommer snart…" på sidan.
   {
     name: "Cascadia",
+    img: "img/cascadia.png",
     cat: "strategi", isNew: true,
     players: "1-4", time: "30-45 min",
     bgg: "https://boardgamegeek.com/boardgame/295947/cascadia",
@@ -317,6 +318,7 @@ const GAMES = [
   },
   {
     name: "Hitster",
+    img: "img/hitster.png",
     cat: "party", isNew: true,
     players: "2-10", time: "30 min",
     bgg: "https://boardgamegeek.com/boardgame/318243/hitster",
@@ -334,7 +336,7 @@ const GAMES = [
     cat: "abstrakt", isNew: true,
     players: "1-4", time: "10-20 min",
     bgg: "https://boardgamegeek.com/boardgame/277458/kluster",
-    text: "Lek med magneter, kan du placera alla dina innan motsåndaren? m några andra magneter fastnar i den du placerar får du ta upp dem på handen igen. Finns i några varianter, men i princip samma spel.",
+    text: "Lek med magneter, kan du placera alla dina innan motsåndaren? Om några andra magneter fastnar i den du placerar får du ta upp dem på handen igen. Finns i några varianter, men i princip samma spel. Kul gimmick några partier, speciellt för yngre, men man kan tröttna. ",
   },
   {
     name: "Sky Team",
@@ -377,6 +379,13 @@ const GAMES = [
     players: "2-5", time: "15-20 min",
     bgg: "https://boardgamegeek.com/boardgame/432456",
     text: "Årets nykomling 2026. Försök att bli av med dina kort snabbast genom att spela ut kombinationer med samma siffra. Om det är lika många kort som andra spelade kort måste de vara högre. Är dina kort kvar efter ett varv kan du kasta dem, men om någon spelar högre under rundan måste du ta upp dem igen - och vända dem! Alla kort har 2 siffror och när du vänder får du nya siffror. En pusselkapplöpning där man lägger ut, plockar upp och vänder för att lyckas gå ut. Ett riktigt bra taktiskt spel på 2 spelare, men även bra med upp till 5.",
+  },
+    {
+    name: "Wingspan Pocket",
+    cat: "strategi", isNew: true,
+    players: "1-5", time: "25-30 min",
+    bgg: "https://boardgamegeek.com/boardgame/473508",
+    text: "Wingspan är ett populärt strategispel. Detta är en minivariant som går på en halvtimme där man plockat det bästa av grundspelet. Mycket trevlig, flyter på bra och enligt vissa bättre än orginalet.",
   },
 ];
 

@@ -69,7 +69,7 @@
   }
 
   function renderShops() {
-    const block = (title, items) =>
+    const block = (title, items) => !items || !items.length ? "" :
       `<div class="shopbox"><h3>${title}</h3><ul>${items
         .map((s) => `<li><a href="${esc(s.url)}" target="_blank" rel="noopener">${esc(s.name)}</a>${s.info ? `<br><small>${esc(s.info)}</small>` : ""}</li>`)
         .join("")}</ul></div>`;
