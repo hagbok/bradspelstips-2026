@@ -76,8 +76,7 @@
     $("#shops").innerHTML =
       block("Fysiska butiker i Stockholm", SHOPS.physical) +
       block("Webbutiker", SHOPS.online) +
-      block("Jämför priser", SHOPS.prices) +
-      block("Utomlands (EU)", SHOPS.abroad);
+      block("Jämför priser", SHOPS.prices);
   }
 
   $("#cats").addEventListener("click", (e) => {
