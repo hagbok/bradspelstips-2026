@@ -274,7 +274,7 @@ const GAMES = [
   // ---------------- Snabba kortspel ----------------
   {
     name: "No Thanks!",
-    img: "img/no-thanks.jpg",
+    img: "img/noThanks.png",
     cat: "snabba",
     players: "3-7", time: "20 min",
     bgg: "https://boardgamegeek.com/boardgame/12942/no-thanks",
