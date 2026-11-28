@@ -326,6 +326,7 @@ const GAMES = [
   },
   {
     name: "Decrypto",
+    img: "img/decrypto.png",
     cat: "party", isNew: true,
     players: "3-8", time: "15-45 min",
     bgg: "https://boardgamegeek.com/boardgame/225694/decrypto",
@@ -333,6 +334,7 @@ const GAMES = [
   },
   {
     name: "Kluster",
+    img: "img/kluster.png",
     cat: "abstrakt", isNew: true,
     players: "1-4", time: "10-20 min",
     bgg: "https://boardgamegeek.com/boardgame/277458/kluster",
@@ -340,6 +342,7 @@ const GAMES = [
   },
   {
     name: "Sky Team",
+    img: "img/Skyteam.png",
     cat: "samarbete", isNew: true,
     players: "2", time: "15 min",
     bgg: "https://boardgamegeek.com/boardgame/373106/sky-team",
@@ -347,6 +350,7 @@ const GAMES = [
   },
   {
     name: "Bomb Busters",
+    img: "img/bombbusters.png",
     cat: "samarbete", isNew: true,
     players: "2-5", time: "30 min",
     bgg: "https://boardgamegeek.com/boardgame/413246/bomb-busters",
@@ -354,6 +358,7 @@ const GAMES = [
   },
   {
     name: "The Fellowship of the Ring: Trick-Taking Game",
+    img: "img/fellowshipring.png",
     cat: "samarbete", isNew: true,
     players: "1-4", time: "20 min",
     bgg: "https://boardgamegeek.com/geeksearch.php?action=search&objecttype=boardgame&q=Fellowship+of+the+Ring+Trick-Taking",
@@ -361,6 +366,7 @@ const GAMES = [
   },
   {
     name: "Scout",
+    img: "img/scout.png",
     cat: "snabba", isNew: true,
     players: "2-5", time: "15 min",
     bgg: "https://boardgamegeek.com/boardgame/291453/scout",
@@ -368,6 +374,7 @@ const GAMES = [
   },
   {
     name: "Point Salad",
+    img: "img/pointsalad.png",
     cat: "snabba", isNew: true,
     players: "2-6", time: "15-30 min",
     bgg: "https://boardgamegeek.com/boardgame/274960/point-salad",
@@ -375,6 +382,7 @@ const GAMES = [
   },
   {
     name: "DNUP",
+    img: "img/dnup.png",
     cat: "snabba", isNew: true,
     players: "2-5", time: "15-20 min",
     bgg: "https://boardgamegeek.com/boardgame/432456",
@@ -382,6 +390,7 @@ const GAMES = [
   },
     {
     name: "Wingspan Pocket",
+    img: "img/wingspanpocket.png",
     cat: "strategi", isNew: true,
     players: "1-5", time: "25-30 min",
     bgg: "https://boardgamegeek.com/boardgame/473508",
