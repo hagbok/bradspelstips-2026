@@ -114,14 +114,6 @@ const GAMES = [
     bgg: "https://boardgamegeek.com/boardgame/39856/dixit",
     text: "Välj ett av de unika och fantasifulla korten på din hand och säg ett ord, en fras eller ett uttryck som är en lagom svår ledtråd. Övriga spelare väljer det kort från sina händer som matchar det du sagt bäst. Alla kort blandas dolt och vänds upp. Nu gäller det för medspelarna att gissa vilket kort som var ditt. Själv får du inga poäng om ingen eller alla gissar rätt, så det gäller att hitta en bra nivå på sin ledtråd. Mycket roligt associationsspel som kan spelas av olika åldrar på lika villkor.",
   },
-  {
-    name: "GiftTRAP",
-    img: "img/gifttrap.jpg",
-    cat: "party",
-    players: "3-8", time: "45 min",
-    bgg: "https://boardgamegeek.com/boardgame/23686/gifttrap",
-    text: "Passar bäst för sällskap som känner varandra ganska väl. Ett antal kort med beskrivningar av presenter läggs på bordet. Alla spelare ska nu dolt välja en present till varje medspelare, och varje present får bara ges bort en gång. Man ska även ranka de tre man själv önskar sig mest samt den man absolut inte vill ha. När alla är klara vänder man upp korten, matchar presenter med önskningar och delar ut poäng på två skalor: lyckade presenter till andra och mottagna presenter. Mer socialt än utmanande, men brukar alltid leda till lite insikter.",
-  },
 
   // ---------------- Tärningsspel ----------------
   {
@@ -389,6 +381,13 @@ const GAMES = [
     text: "Årets nykomling 2026. Försök att bli av med dina kort snabbast genom att spela ut kombinationer med samma siffra. Om det är lika många kort som andra spelade kort måste de vara högre. Är dina kort kvar efter ett varv kan du kasta dem, men om någon spelar högre under rundan måste du ta upp dem igen - och vända dem! Alla kort har 2 siffror och när du vänder får du nya siffror. En pusselkapplöpning där man lägger ut, plockar upp och vänder för att lyckas gå ut. Ett riktigt bra taktiskt spel på 2 spelare, men även bra med upp till 5.",
   },
     {
+    name: "Smart10",
+    cat: "party", isNew: true,
+    players: "2-8", time: "20-120 min",
+    bgg: "https://boardgamegeek.com/boardgame/241590/smart10",
+    text: "",
+  },
+  {
     name: "Wingspan Pocket",
     img: "img/wingspanpocket.png",
     cat: "strategi", isNew: true,
