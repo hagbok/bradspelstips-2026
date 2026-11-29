@@ -16,14 +16,22 @@
 //   isNew    (valfritt) true för nya tips 2026
 // ============================================================
 
+// intro: text som visas under kategorirubriken (lämna "" för ingen text)
 const CATEGORIES = [
-  { id: "strategi", name: "Strategispel", icon: "♜" },
-  { id: "party", name: "Partyspel & frågespel", icon: "🎉" },
-  { id: "tarning", name: "Tärningsspel", icon: "🎲" },
-  { id: "abstrakt", name: "Abstrakta spel", icon: "◆" },
-  { id: "samarbete", name: "Samarbetsspel", icon: "🤝" },
-  { id: "tva", name: "För två", icon: "♥" },
-  { id: "snabba", name: "Kluriga kortspel", icon: "🃏" },
+  { id: "strategi", name: "Strategispel", icon: "♜",
+    intro: "xxx" },
+  { id: "party", name: "Partyspel & frågespel", icon: "🎉",
+    intro: "xxx" },
+  { id: "tarning", name: "Tärningsspel", icon: "🎲",
+    intro: "xxx" },
+  { id: "abstrakt", name: "Abstrakta spel", icon: "◆",
+    intro: "xxx" },
+  { id: "samarbete", name: "Samarbetsspel", icon: "🤝",
+    intro: "xxx" },
+  { id: "tva", name: "För två", icon: "♥",
+    intro: "xxx" },
+  { id: "snabba", name: "Kluriga kortspel", icon: "🃏",
+    intro: "xxx" },
 ];
 
 const GAMES = [

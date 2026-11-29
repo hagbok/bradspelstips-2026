@@ -55,7 +55,7 @@
         .sort((a, b) => (b.isNew ? 1 : 0) - (a.isNew ? 1 : 0));
       if (!games.length) continue;
       total += games.length;
-      html += `<section class="cat" id="${c.id}"><h2><span class="cat-icon" aria-hidden="true">${c.icon}</span>${esc(c.name)}</h2><div class="grid">${games.map(card).join("")}</div></section>`;
+      html += `<section class="cat" id="${c.id}"><h2><span class="cat-icon" aria-hidden="true">${c.icon}</span>${esc(c.name)}</h2>${c.intro ? `<p class="cat-intro">${esc(c.intro)}</p>` : ""}<div class="grid">${games.map(card).join("")}</div></section>`;
     }
     $("#list").innerHTML = html;
     $("#nohits").hidden = total > 0;
