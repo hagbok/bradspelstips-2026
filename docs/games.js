@@ -19,7 +19,7 @@
 // intro: text som visas under kategorirubriken (lämna "" för ingen text)
 const CATEGORIES = [
   { id: "strategi", name: "Strategispel", icon: "♜",
-    intro: "xxx" },
+    intro: "lite klurigare spel och lite mindre tur" },
   { id: "party", name: "Partyspel & frågespel", icon: "🎉",
     intro: "xxx" },
   { id: "tarning", name: "Tärningsspel", icon: "🎲",
