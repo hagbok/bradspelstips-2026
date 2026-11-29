@@ -35,7 +35,7 @@
         <div class="game-head">
           ${g.img ? `<a class="cover" href="${esc(g.bgg)}" target="_blank" rel="noopener"><img src="${esc(g.img)}" alt="${esc(g.name)}" loading="lazy"></a>` : ""}
           <div>
-            <h3><a href="${esc(g.bgg)}" target="_blank" rel="noopener">${esc(g.name)}</a>${g.isNew ? ' <span class="badge">Nytt 2026</span>' : ""}</h3>
+            <h3><a href="${esc(g.bgg)}" target="_blank" rel="noopener">${esc(g.name)}</a>${g.isNew ? ' <span class="badge">Tillagd 2026</span>' : ""}</h3>
             ${g.alt ? `<p class="alt">${esc(g.alt)}</p>` : ""}
             <ul class="stats">
               ${stat("👥", g.players, "Antal spelare")}
@@ -90,11 +90,11 @@
   $("#players").addEventListener("change", (e) => { state.players = e.target.value; render(); });
   $("#onlyNew").addEventListener("change", (e) => { state.onlyNew = e.target.checked; render(); });
 
-  // Show "Nytt 2026 (n)" toggle only when there are new games
+  // Show "Bara tillagda 2026 (n)" toggle only when there are new games
   const newCount = GAMES.filter((g) => g.isNew).length;
   const newLabel = $("#onlyNew").closest("label");
   if (!newCount) newLabel.hidden = true;
-  else newLabel.lastChild.textContent = ` Bara nytt 2026 (${newCount})`;
+  else newLabel.lastChild.textContent = ` Bara tillagda 2026 (${newCount})`;
 
   renderCats();
   renderShops();

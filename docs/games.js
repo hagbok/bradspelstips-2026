@@ -1,7 +1,7 @@
 // ============================================================
 //  Brädspelstips 2026 – speldata
 //  Lägg till ett nytt spel genom att kopiera ett block i GAMES
-//  och ändra värdena. Sätt  isNew: true  för att få "Nytt 2026"-märket.
+//  och ändra värdena. Sätt  isNew: true  för att få "Tillagd 2026"-märket.
 //
 //  Fält:
 //   name     Spelets namn
