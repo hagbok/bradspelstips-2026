@@ -19,19 +19,19 @@
 // intro: text som visas under kategorirubriken (lämna "" för ingen text)
 const CATEGORIES = [
   { id: "strategi", name: "Strategispel", icon: "♜",
-    intro: "lite klurigare spel och lite mindre tur" },
+    intro: "Lite klurigare spel." },
   { id: "party", name: "Partyspel & frågespel", icon: "🎉",
-    intro: "xxx" },
+    intro: "För större grupper, ofta i lag," },
   { id: "tarning", name: "Tärningsspel", icon: "🎲",
-    intro: "xxx" },
+    intro: "Spel med tärning helt enkelt, " },
   { id: "abstrakt", name: "Abstrakta spel", icon: "◆",
-    intro: "xxx" },
+    intro: "När du vill använda hjärnan." },
   { id: "samarbete", name: "Samarbetsspel", icon: "🤝",
-    intro: "xxx" },
+    intro: "Spel där ni försöker klara något tillsammans." },
   { id: "tva", name: "För två", icon: "♥",
-    intro: "xxx" },
+    intro: "Bra spel för två spelare." },
   { id: "snabba", name: "Kluriga kortspel", icon: "🃏",
-    intro: "xxx" },
+    intro: "Kluriga, elaka och roliga kortspel." },
 ];
 
 const GAMES = [
