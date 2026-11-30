@@ -12,8 +12,14 @@
   function fits(g) {
     if (state.cat && g.cat !== state.cat) return false;
     if (state.onlyNew && !g.isNew) return false;
-    // Speltid: spelets längsta tid (t.ex. "30-60 min" -> 60) får inte överstiga valt max
-    if (state.time && range(g.time)[1] > Number(state.time)) return false;
+    // Speltid "ungefär": spelets längsta tid (t.ex. "30-60 min" -> 60) ska ligga i valt intervall,
+    // dvs. över föregående val och högst valt värde (15 / 16-30 / 31-60 / 61-120)
+    if (state.time) {
+      const steps = [0, 15, 30, 60, 120];
+      const hi = Number(state.time), lo = steps[steps.indexOf(hi) - 1];
+      const t = range(g.time)[1];
+      if (t <= lo || t > hi) return false;
+    }
     if (state.players) {
       const want = Number(state.players);
       const [lo, hi] = range(g.players);
