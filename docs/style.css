@@ -70,7 +70,11 @@ a { color: var(--accent-2); }
   padding: 12px 0; margin: 16px 0 8px;
   border-bottom: 1px solid var(--line);
 }
-.cats { display: flex; gap: 6px; overflow-x: auto; padding-bottom: 6px; scrollbar-width: thin; }
+.cats { display: flex; flex-wrap: wrap; gap: 6px; padding-bottom: 6px; }
+@media (max-width: 640px) {
+  .cats { flex-wrap: nowrap; overflow-x: auto; scrollbar-width: none; }
+  .cats::-webkit-scrollbar { display: none; }
+}
 .cats button {
   flex: none; border: 1px solid var(--line); background: var(--surface); color: var(--ink);
   border-radius: 999px; padding: 6px 14px; font: inherit; font-size: .9rem; cursor: pointer;
