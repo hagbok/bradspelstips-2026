@@ -70,12 +70,12 @@
   }
 
   function renderCats() {
-    const all = [{ id: "", name: "Alla" }, ...CATEGORIES];
-    $("#cats").innerHTML = all
-      .map((c) => `<button type="button" data-cat="${c.id}" aria-pressed="${state.cat === c.id}">${esc(c.name)}</button>`)
-      .join("") +
-      `<a class="shop-btn" href="#butiker">🛒 Butiker</a>`;
+    const btn = (c) => `<button type="button" data-cat="${c.id}" aria-pressed="${state.cat === c.id}">${esc(c.name)}</button>`;
+    $("#cats").innerHTML =
+      `<div class="cats-row">${btn({ id: "", name: "Alla kategorier" })}<a class="shop-btn" href="#butiker">🛒 Butiker</a></div>` +
+      `<div class="cats-row cats-list">${CATEGORIES.map(btn).join("")}</div>`;
   }
+
 
   function renderShops() {
     const block = (title, items) => !items || !items.length ? "" :
