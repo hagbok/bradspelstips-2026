@@ -1,7 +1,7 @@
 (function () {
   const $ = (s) => document.querySelector(s);
   const esc = (s) => String(s).replace(/[&<>"]/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]));
-  const state = { cat: "", q: "", players: "", onlyNew: false };
+  const state = { cat: "", q: "", players: "", time: "", onlyNew: false };
 
   // "2-5" -> [2,5], "2" -> [2,2]
   function range(p) {
@@ -12,6 +12,8 @@
   function fits(g) {
     if (state.cat && g.cat !== state.cat) return false;
     if (state.onlyNew && !g.isNew) return false;
+    // Speltid: spelets längsta tid (t.ex. "30-60 min" -> 60) får inte överstiga valt max
+    if (state.time && range(g.time)[1] > Number(state.time)) return false;
     if (state.players) {
       const want = Number(state.players);
       const [lo, hi] = range(g.players);
@@ -88,6 +90,7 @@
   });
   $("#q").addEventListener("input", (e) => { state.q = e.target.value.trim(); render(); });
   $("#players").addEventListener("change", (e) => { state.players = e.target.value; render(); });
+  $("#time").addEventListener("change", (e) => { state.time = e.target.value; render(); });
   $("#onlyNew").addEventListener("change", (e) => { state.onlyNew = e.target.checked; render(); });
 
   // Show "Bara tillagda 2026 (n)" toggle only when there are new games
