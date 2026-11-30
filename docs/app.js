@@ -73,8 +73,7 @@
     const all = [{ id: "", name: "Alla" }, ...CATEGORIES];
     $("#cats").innerHTML = all
       .map((c) => `<button type="button" data-cat="${c.id}" aria-pressed="${state.cat === c.id}">${esc(c.name)}</button>`)
-      .join("") +
-      `<a class="shop-btn" href="#butiker">🛒 Butiker</a>`;
+      .join("");
   }
 
   function renderShops() {
