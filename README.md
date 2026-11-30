@@ -30,3 +30,6 @@ Lägg upp innehållet i mappen `docs/`. Ingen byggprocess behövs.
 - **Netlify Drop**: dra mappen `docs` till https://app.netlify.com/drop. Det är snabbast och kräver inget git.
 - **GitHub Pages**: pusha repot och gå till Settings → Pages. Välj Deploy from a branch → `main` / `/docs`. Ändringar som pushas syns på sidan efter någon minut.
 - **Cloudflare Pages**: koppla ett repo eller ladda upp mappen direkt.
+
+## Besöksstatistik
+Sidan räknar besök med [GoatCounter](https://www.goatcounter.com) (inga kakor, ingen cookie-banner behövs). Statistiken finns på https://bradspelstips2026.goatcounter.com. Besök från localhost räknas inte.
